@@ -99,4 +99,4 @@ Jika berhasil, kalian akan melihat tampilan dari camera ESP32CAM pada web server
   <img src="https://user-images.githubusercontent.com/92637327/203850673-92ed2f90-b7fc-4dda-abe9-7f6b73b092c4.png">
 </p>
 
-Pada modul berikutnya, kita akan menambahkan fitur Image Recognition dan Computer Vision pada ESP32CAM kita dengan menggunakan API yang disediakan oleh [Clarifai](clarifai.com). So, stay tuned and keep your spirit up!
+Pada modul berikutnya, kita akan menambahkan fitur Image Recognition dan Computer Vision pada ESP32CAM kita dengan menggunakan API yang disediakan oleh [Clarifai](https://www.clarifai.com). So, stay tuned and keep your spirit up!
