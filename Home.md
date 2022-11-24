@@ -1,1 +1,1 @@
-Welcome to the CLUB-IOT wiki!
+Selamat datang di Klub IoT Departemen Teknologi Informasi ITS!
