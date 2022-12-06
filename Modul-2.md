@@ -4,7 +4,9 @@
 
 Agar streaming langsung video dapat dilihat di komputer kita, kita perlu menulis beberapa script Python yang memungkinkan kita mengambil frame dari video. Langkah pertama adalah menginstall Python. Buka python.org dan unduh Python versi 3.x.x (Lebih baik jika di atas 3.6). Kita download anaconda terlebih dahulu melalui link [berikut](https://repo.anaconda.com/archive/Anaconda3-2022.10-Windows-x86_64.exe). Ikuti langkah berikut.
 1. Buka Installer lalu klik 'Next' dan di halaman berikutnya klik 'I Agree' jika Anda merasa setuju dengan persetujuan Anaconda
+
 ![image](https://user-images.githubusercontent.com/92637327/206000791-a46d2328-cbbb-4b89-b020-89e789de04aa.png)
+
 ![image](https://user-images.githubusercontent.com/92637327/206000937-b2b70714-dc11-4129-b026-2cf532d565a6.png)
 
 2. Lalu pada halaman berikutnya, pilih install untuk semua user dengan mengklik "All Users".
